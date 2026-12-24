@@ -1,5 +1,4 @@
 ﻿using System.Collections.Generic;
-using System.Linq;
 using HugsLib;
 using HugsLib.Settings;
 using Psychology;
@@ -87,29 +86,7 @@ public class GradualRomanceMod : ModBase
 
     public static bool informalRomanceLetters;
 
-    //public static bool useFacialAttractiveness;
     public static bool detailedDebugLogs;
-
-
-    //CHECK MODS
-    /*
-    public static bool UsingDubsBadHygiene()
-    {
-        try
-        {
-            if (LoadedModManager.RunningModsListForReading.Any(x=> x.Name == "Dubs Bad Hygiene"))
-            {
-                return true;
-            }
-            else
-            {
-                return false;
-            }
-
-        }
-        catch (TypeLoadException ex) { return false; }
-    }
-    */
 
     private static readonly Dictionary<ThingDef, SimpleCurve> maleSexDriveCurves = new();
 

@@ -37,7 +37,7 @@ public class FlirtReactionDef : Def
             }
 
             workerInt = (FlirtReactionWorker)Activator.CreateInstance(workerClass);
-            workerInt.reaction = this;
+            workerInt?.reaction = this;
 
             return workerInt;
         }

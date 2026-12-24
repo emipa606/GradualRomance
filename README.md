@@ -1,15 +1,15 @@
 # [Gradual Romance (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2503845409)
 
-![Image](https://i.imgur.com/buuPQel.png)
+![Image](https://img.litet.net/logos/Info.png)
 
 Update of Nationalitys mod
 https://github.com/NationalityNZ/Gradual_Romance-Rimworld-mod
 
 - Corrected a few things but not deep-tested it
 
-![Image](https://i.imgur.com/pufA0kM.png)
+![Image](https://img.litet.net/logos/Notice.png)
 	
-![Image](https://i.imgur.com/Z4GOv8H.png)
+![Image](https://img.litet.net/logos/OriginalDescription.png)
 
     Version: Alpha 1
 
@@ -75,13 +75,13 @@ https://github.com/NationalityNZ/Gradual_Romance-Rimworld-mod
     Gradual Romance is incompatible with most other relationship mods, especially Rational Romance, but should be compatible with most anything else.
    
 
-![Image](https://i.imgur.com/PwoNOj4.png)
+![Image](https://img.litet.net/logos/ReportingIssues.png)
 
 
 
 -  See if the the error persists if you just have this mod and its requirements active.
 -  If not, try adding your other mods until it happens again.
--  Post your error-log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) or the standalone [Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) and command Ctrl+F12
+-  Always post your log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404)
 -  For best support, please use the Discord-channel for error-reporting.
 -  Do not report errors by making a discussion-thread, I get no notification of that.
 -  If you have the solution for a problem, please post it to the GitHub repository.
@@ -89,4 +89,4 @@ https://github.com/NationalityNZ/Gradual_Romance-Rimworld-mod
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/GradualRomance?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2503845409) | tags:  interactions,  overhaul
+[![Image](https://img.shields.io/github/v/release/emipa606/GradualRomance?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2503845409) | interactions, overhaul

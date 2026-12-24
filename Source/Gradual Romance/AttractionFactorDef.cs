@@ -48,7 +48,7 @@ public class AttractionFactorDef : Def
             }
 
             calcInt = (AttractionCalculator)Activator.CreateInstance(calculatorClass);
-            calcInt.def = this;
+            calcInt?.def = this;
 
             return calcInt;
         }

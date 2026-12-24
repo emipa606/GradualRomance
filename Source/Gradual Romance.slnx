@@ -6,4 +6,49 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="Gradual Romance/Gradual Romance.csproj" />
+  <Folder Name="/XML/1.7/Defs/TraitDefs/">
+    <File Path="../1.7/Defs/TraitDefs/GradualRomance_Traits.xml" />
+  </Folder>
+  <Folder Name="/XML/Languages/English/Keyed/">
+    <File Path="../Languages/English/Keyed/LangSettings.xml" />
+    <File Path="../Languages/English/Keyed/Letters.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/InteractionDefs/">
+    <File Path="../1.7/Defs/InteractionDefs/GradualRomance_Interactions_Romance.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/AttractionFactorDefs/">
+    <File Path="../1.7/Defs/AttractionFactorDefs/GradualRomance_AttractionFactorCategories.xml" />
+    <File Path="../1.7/Defs/AttractionFactorDefs/GradualRomance_AttractionFactors.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/TaleDefs/">
+    <File Path="../1.7/Defs/TaleDefs/GradualRomance_TaleDefs.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThoughtDefs/">
+    <File Path="../1.7/Defs/ThoughtDefs/GradualRomance_Thoughts_Memory_Social.xml" />
+    <File Path="../1.7/Defs/ThoughtDefs/GradualRomance_Thoughts_Memory.xml" />
+    <File Path="../1.7/Defs/ThoughtDefs/GradualRomance_Thoughts_Situation_Social.xml" />
+    <File Path="../1.7/Defs/ThoughtDefs/GradualRomance_Thoughts_Situation.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/StatDefs/">
+    <File Path="../1.7/Defs/StatDefs/GradualRomance_StatDefs.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/FlirtStyleDefs/">
+    <File Path="../1.7/Defs/FlirtStyleDefs/GradualRomance_FlirtStyles.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/FlirtReactionDefs/">
+    <File Path="../1.7/Defs/FlirtReactionDefs/GradualRomance_FlirtReactions.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/CoreDefPatches.xml" />
+    <File Path="../1.7/Patches/PawnRelationPatches.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/PawnRelationDefs/">
+    <File Path="../1.7/Defs/PawnRelationDefs/GradualRomance_PawnRelations.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/RulePackDefs/">
+    <File Path="../1.7/Defs/RulePackDefs/GradualRomance_RulePacks.xml" />
+  </Folder>
 </Solution>
